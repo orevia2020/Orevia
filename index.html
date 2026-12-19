@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="OREVIA — The Art of Gifting. Thoughtfully curated gifts for life's special moments.">
+<title>OREVIA | The Art of Gifting</title>
+<style>
+:root{--black:#101010;--ink:#191613;--gold:#c9a15b;--gold2:#e5c98f;--cream:#f7f2e9;--muted:#b9b0a1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.topbar{background:#080808;color:#d9c08e;text-align:center;padding:9px 14px;font-size:11px;letter-spacing:2px}
+header{background:var(--black);color:white;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #3b3020}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:62px;height:62px;object-fit:contain}.brandtext{font-family:Georgia,serif;color:var(--gold2);font-size:27px;letter-spacing:5px}.tagline{font-size:9px;letter-spacing:3px;color:#d6c29c;margin-top:4px}
+nav{display:flex;gap:22px;align-items:center;font-size:12px;letter-spacing:1px;color:#eee}nav a:hover{color:var(--gold2)}
+.cartbtn{border:1px solid var(--gold);padding:10px 14px;color:var(--gold2);background:transparent}
+.hero{background:linear-gradient(90deg,rgba(8,8,8,.94),rgba(8,8,8,.65)),radial-gradient(circle at 80% 40%,#594326,#15120e 60%);color:white;padding:86px 7%;min-height:440px;display:flex;align-items:center}
+.hero-inner{max-width:650px}.eyebrow{color:var(--gold2);letter-spacing:4px;font-size:11px;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(42px,7vw,76px);line-height:1.04;margin:18px 0;color:#f7f0e4}
+.hero p{color:#d3cabb;line-height:1.8;max-width:510px;font-size:15px}
+.btn{display:inline-block;background:var(--gold);color:#17120b;padding:14px 23px;border:0;margin-top:18px;font-size:11px;letter-spacing:1.5px;font-weight:bold}
+.btn:hover{background:var(--gold2)}
+section{padding:65px 6%}.sectionhead{text-align:center;margin-bottom:35px}.sectionhead .eyebrow{color:#98713a}.sectionhead h2{font:400 38px Georgia,serif;margin:10px 0}.sectionhead p{color:#766e62;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:#fff;border:1px solid #e7dfd1;box-shadow:0 8px 25px #21180b0b}
+.product-art{height:220px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#e8dfd0,#f9f6f0);font-size:65px}
+.product-info{padding:20px}.product-info h3{font:400 22px Georgia,serif;margin:0 0 8px}.product-info p{font-size:12px;color:#756d61;line-height:1.6;min-height:38px}.price{font-weight:bold;color:#8b642e;font-size:14px}.product-actions{display:flex;gap:8px;margin-top:14px}.product-actions button{flex:1;padding:11px 8px;border:1px solid #b48b4b;background:white;color:#49351a;font-size:10px;letter-spacing:.7px}.product-actions button:first-child{background:#171411;color:#e5c98f;border-color:#171411}
+.note{background:#171411;color:#e8dcc6;text-align:center;padding:35px 7%;line-height:1.8}.note h2{font:400 30px Georgia,serif;color:var(--gold2);margin:0 0 10px}
+.about{max-width:760px;margin:auto;text-align:center;line-height:1.9;color:#6f665a;font-size:14px}
+footer{background:#0d0c0a;color:#d9cdb9;padding:42px 6%;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}footer h3{font:400 21px Georgia,serif;color:var(--gold2)}footer p,footer a{font-size:12px;line-height:1.9;color:#c3b8a6}footer a{display:block}.copyright{background:#080807;color:#8f8577;text-align:center;padding:14px;font-size:10px;letter-spacing:1px}
+.cart-panel{position:fixed;right:16px;bottom:16px;background:#171411;color:#f5ead6;padding:16px 18px;box-shadow:0 8px 30px #0004;z-index:5;max-width:300px;border:1px solid #8e6d3d;display:none}.cart-panel strong{color:var(--gold2)}.cart-panel button{margin-top:10px;background:var(--gold);border:0;padding:10px 14px;width:100%;font-weight:bold}
+@media(max-width:760px){header{flex-wrap:wrap}nav{order:3;width:100%;justify-content:center;gap:14px;flex-wrap:wrap}.grid{grid-template-columns:1fr 1fr}.product-art{height:160px}footer{grid-template-columns:1fr}.hero{padding:65px 7%;min-height:390px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.brand img{width:48px;height:48px}.brandtext{font-size:22px}.hero{min-height:360px}section{padding:48px 5%}}
+</style>
+</head>
+<body>
+<div class="topbar">THOUGHTFULLY CURATED • MADE FOR YOUR MOMENTS</div>
+<header>
+  <a class="brand" href="#">
+    <img src="assets/orevia-logo.webp" alt="OREVIA logo" onerror="this.style.display='none'">
+    <div><div class="brandtext">OREVIA</div><div class="tagline">THE ART OF GIFTING</div></div>
+  </a>
+  <nav><a href="#home">HOME</a><a href="#shop">SHOP</a><a href="#about">OUR STORY</a><a href="#contact">CONTACT</a></nav>
+  <button class="cartbtn" onclick="showCart()">BAG (<span id="count">0</span>)</button>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div class="eyebrow">A LITTLE THOUGHT. A LASTING MEMORY.</div>
+  <h1>Make every moment<br>feel extraordinary.</h1>
+  <p>Discover thoughtful bouquets, beautiful hampers and personalized gifts, created to make the people you love feel special.</p>
+  <a class="btn" href="#shop">EXPLORE THE COLLECTION</a>
+</div></section>
+<section id="shop">
+  <div class="sectionhead"><div class="eyebrow">THE OREVIA COLLECTION</div><h2>Find the perfect gesture</h2><p>Our starter collection — product names, prices and photos can be updated as your range is finalized.</p></div>
+  <div class="grid">
+    <article class="product"><div class="product-art">💐</div><div class="product-info"><h3>Signature Bouquet</h3><p>A thoughtfully styled bouquet, customized with your choice of details.</p><div class="price">Price on request</div><div class="product-actions"><button onclick="add('Signature Bouquet')">ADD TO BAG</button><button onclick="orderOne('Signature Bouquet')">ORDER</button></div></div></article>
+    <article class="product"><div class="product-art">🎁</div><div class="product-info"><h3>Luxury Gift Hamper</h3><p>A curated gift hamper for birthdays, celebrations and special moments.</p><div class="price">Price on request</div><div class="product-actions"><button onclick="add('Luxury Gift Hamper')">ADD TO BAG</button><button onclick="orderOne('Luxury Gift Hamper')">ORDER</button></div></div></article>
+    <article class="product"><div class="product-art">🍫</div><div class="product-info"><h3>Chocolate Bouquet</h3><p>A sweet surprise, beautifully wrapped and made to order.</p><div class="price">Price on request</div><div class="product-actions"><button onclick="add('Chocolate Bouquet')">ADD TO BAG</button><button onclick="orderOne('Chocolate Bouquet')">ORDER</button></div></div></article>
+    <article class="product"><div class="product-art">💝</div><div class="product-info"><h3>Personalized Gift Box</h3><p>Your message, your theme and your personal touch in one box.</p><div class="price">Price on request</div><div class="product-actions"><button onclick="add('Personalized Gift Box')">ADD TO BAG</button><button onclick="orderOne('Personalized Gift Box')">ORDER</button></div></div></article>
+    <article class="product"><div class="product-art">🌹</div><div class="product-info"><h3>Anniversary Surprise</h3><p>A special keepsake-style gift for a moment worth remembering.</p><div class="price">Price on request</div><div class="product-actions"><button onclick="add('Anniversary Surprise')">ADD TO BAG</button><button onclick="orderOne('Anniversary Surprise')">ORDER</button></div></div></article>
+    <article class="product"><div class="product-art">✨</div><div class="product-info"><h3>Custom Gift Creation</h3><p>Tell us your idea and let us create something personal for you.</p><div class="price">Quote on request</div><div class="product-actions"><button onclick="add('Custom Gift Creation')">ADD TO BAG</button><button onclick="orderOne('Custom Gift Creation')">ORDER</button></div></div></article>
+  </div>
+</section>
+<div class="note"><h2>Made personal. Given with love.</h2><div>Have a special idea in mind? We create gifts around your occasion, style and budget.</div><a class="btn" href="https://wa.me/923243501443?text=Hello%20OREVIA%2C%20I%20want%20to%20customize%20a%20gift." target="_blank" rel="noopener">CUSTOMIZE YOUR GIFT</a></div>
+<section id="about"><div class="sectionhead"><div class="eyebrow">A NOTE FROM OREVIA</div><h2>The art is in the thought</h2></div><div class="about">OREVIA is about making meaningful moments feel even more special. From thoughtful bouquets to personalized gift creations, every order is prepared around the person, the occasion and the feeling you want to share.</div></section>
+<section id="contact"><div class="sectionhead"><div class="eyebrow">LET'S MAKE SOMEONE SMILE</div><h2>We'd love to hear your idea</h2><p>For orders, custom requests and questions, message us directly.</p><a class="btn" href="https://wa.me/923243501443?text=Hello%20OREVIA%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">CHAT ON WHATSAPP</a></div></section>
+</main>
+<footer><div><h3>OREVIA</h3><p>THE ART OF GIFTING<br>Thoughtfully curated gifts for life's special moments.</p></div><div><h3>Explore</h3><a href="#shop">Shop collection</a><a href="#about">Our story</a><a href="#contact">Contact</a></div><div><h3>Get in touch</h3><a href="https://wa.me/923243501443" target="_blank" rel="noopener">WhatsApp: +92 324 3501443</a><p>Instagram & social links can be added here.</p></div></footer>
+<div class="copyright">© <span id="year"></span> OREVIA. THE ART OF GIFTING.</div>
+<div class="cart-panel" id="cart"><strong>Your gift bag</strong><div id="items" style="font-size:12px;line-height:1.8;margin-top:8px">Your bag is empty.</div><button onclick="checkout()">SEND ORDER ON WHATSAPP</button><button onclick="closeCart()" style="background:transparent;color:#e5c98f;border:1px solid #8e6d3d">CLOSE</button></div>
+<script>
+const phone='923243501443';let bag=[];
+document.getElementById('year').textContent=new Date().getFullYear();
+function add(name){bag.push(name);document.getElementById('count').textContent=bag.length;showCart()}
+function showCart(){document.getElementById('cart').style.display='block';renderBag()}
+function closeCart(){document.getElementById('cart').style.display='none'}
+function renderBag(){document.getElementById('items').innerHTML=bag.length?bag.map((x,i)=>`${i+1}. ${x}`).join('<br>'):'Your bag is empty.'}
+function checkout(){if(!bag.length){alert('Please add a product first.');return}let msg='Hello OREVIA! I would like to enquire about these gifts:%0A'+bag.map((x,i)=>`${i+1}. ${encodeURIComponent(x)}`).join('%0A')+'%0APlease share customization and pricing details.';window.open(`https://wa.me/${phone}?text=${msg}`,'_blank')}
+function orderOne(name){window.open(`https://wa.me/${phone}?text=${encodeURIComponent('Hello OREVIA! I am interested in: '+name+'. Please share customization and pricing details.')}`,'_blank')}
+</script>
+</body></html>
